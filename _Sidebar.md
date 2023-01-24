@@ -1,11 +1,11 @@
 # Overview 
-1. [About application](../../wiki/About-application)
-2. [Application requirements](../../wiki/Application-requirements)
-3. [Quick start](../../wiki/Quick-start)
+1. [About application](../wiki/About-application)
+2. [Application requirements](../wiki/Application-requirements)
+3. [Quick start](../wiki/Quick-start)
 ***
 # User manual 
-1. [Main user interface](../../wiki/Main-User-Interface)
-2. [Application modes](../../wiki/Application-modes)
+1. [Main user interface](../wiki/Main-User-Interface)
+2. [Application modes](../wiki/Application-modes)
 3. [Account](https://pages.github.com/)
 ***
 # Developers manual 
