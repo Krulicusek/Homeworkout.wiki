@@ -16,6 +16,6 @@ To run this application, you need to meet the cross-platform requirements:
 
 ### Android Application
 * **Access to the internet** (Consent to access the Internet and Network State Information on Android)
-* Minimal Android version: **Android 7.0 Nougat (API Level 24)**
+* Minimal Android version: **Android 7.0 Nougat** (API Level 24)
 * 1000GB pamięci RAM
 * Stabilność emocjonalną
