@@ -1,5 +1,5 @@
 # Overview 
-1. [About application](https://pages.github.com/)
+1. [About application](https://github.com/Krulicusek/Homeworkout/wiki/About-application)
 2. [Application requirements](https://pages.github.com/)
 3. [Quick start](https://pages.github.com/)
 ***
