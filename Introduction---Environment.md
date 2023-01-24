@@ -1,1 +1,0 @@
-Krótka notka o wymaganiach aplikacji i konfiguracji IDE
