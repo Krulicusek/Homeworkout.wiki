@@ -1,4 +1,3 @@
-***
 # Overview 
 1. About application
 2. Application requirements
