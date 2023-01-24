@@ -12,6 +12,6 @@
 ***
 ## Developers manual 
 1. [Configuration IDE](../wiki/Configuration-IDE/)
-2. [Class structures](https://pages.github.com/)
+2. [Class structures](../wiki/Class-structures)
 3. [Features](https://pages.github.com/)
 ***
