@@ -15,6 +15,7 @@ To run this application, you need to meet the cross-platform requirements:
 * 69GB pamięci RAM
 
 ### Android Application
+* Access to the internet (Consent to access the Internet and Network State Information on Android.)
 * Z deszczu pod rynnę, min. Android 10
 * 1000GB pamięci RAM
 * Stabilność emocjonalną
