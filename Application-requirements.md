@@ -1,3 +1,9 @@
+## Technologies used:
+|     Name    | Version |
+| ------------- | ------------- |
+| **.NET Framework** |  **6.0** (LTS) |
+| **AntDesign Theme**  | 0.12.7  |
+
 ## Application minimal requirements
 To run this application, you need to meet the cross-platform requirements:
 ### Windows Application
