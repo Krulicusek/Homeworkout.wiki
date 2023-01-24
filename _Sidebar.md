@@ -11,7 +11,7 @@
 # Developers manual 
 1. [Configuration IDE](https://pages.github.com/)
 2. [Class structures](https://pages.github.com/)
- - Main class (main app page) 
- - Sub-main class (page 2)
+- Main class (main app page) 
+- Sub-main class (page 2)
 3. [Features](https://pages.github.com/)
 ***
