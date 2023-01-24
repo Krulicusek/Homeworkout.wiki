@@ -11,7 +11,7 @@
 3. [Account](https://pages.github.com/)
 ***
 ## Developers manual 
-1. [Configuration IDE](../wiki/Configuration-IDE/)
-2. [Class structures](../wiki/Class-structures/)
+1. [Configuration IDE](../wiki/Configuration-IDE)
+2. [Class structures](../wiki/Class-structures)
 3. [Features](https://pages.github.com/)
 ***
