@@ -1,10 +1,10 @@
 # Overview 
-1. [About application](https://github.com/Krulicusek/Homeworkout/wiki/About-application)
-2. [Application requirements](https://github.com/Krulicusek/Homeworkout/wiki/Application-requirements)
-3. [Quick start](https://github.com/Krulicusek/Homeworkout/wiki/Quick-start)
+1. [About application](../../wiki/About-application)
+2. [Application requirements](../../wiki/Application-requirements)
+3. [Quick start](../../wiki/Quick-start)
 ***
 # User manual 
-1. [Main user interface](https://pages.github.com/)
+1. [Main user interface](../../wiki/Main-User-Interface)
 2. [Application modes](https://pages.github.com/)
 3. [Account](https://pages.github.com/)
 ***
