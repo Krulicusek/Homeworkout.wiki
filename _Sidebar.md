@@ -1,6 +1,6 @@
 # Overview 
 1. [About application](https://github.com/Krulicusek/Homeworkout/wiki/About-application)
-2. [Application requirements](https://pages.github.com/)
+2. [Application requirements](https://github.com/Krulicusek/Homeworkout/wiki/Application-requirements)
 3. [Quick start](https://pages.github.com/)
 ***
 # User manual 
