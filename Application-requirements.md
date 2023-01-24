@@ -9,13 +9,13 @@
 ## Application minimal requirements
 To run this application, you need to meet the cross-platform requirements:
 ### Windows Application
-* Bindows to gupi system 10 minimun (ha tfu 7meczka najlepsza)
+* **Windows 10** (v.1809)
 * Zainstalowany [.NET Framework](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)  w wersji min. 21.37
 * 300GB wolnej pamięci na SSD dysk tysionc
 * 69GB pamięci RAM
 
 ### Android Application
 * **Access to the internet** (Consent to access the Internet and Network State Information on Android)
-* Z deszczu pod rynnę, min. Android 10
+* Minimal Android version: **Android 7.0 Nougat (API Level 24)**
 * 1000GB pamięci RAM
 * Stabilność emocjonalną
