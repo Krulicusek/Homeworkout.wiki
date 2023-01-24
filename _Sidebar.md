@@ -5,7 +5,7 @@
 ***
 # User manual 
 1. [Main user interface](../../wiki/Main-User-Interface)
-2. [Application modes](https://pages.github.com/)
+2. [Application modes](../../wiki/Application-modes)
 3. [Account](https://pages.github.com/)
 ***
 # Developers manual 
