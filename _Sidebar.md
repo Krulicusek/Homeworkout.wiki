@@ -1,4 +1,4 @@
-# [About application](https://pages.github.com/) Overview 
+# Overview 
 1. [About application](https://pages.github.com/)
 2. [Application requirements](https://pages.github.com/)
 3. [Quick start](https://pages.github.com/)
