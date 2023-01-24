@@ -15,7 +15,7 @@ Bla bla ćwiczenie
 </p>
 
 #### Description:
-> In this login panel is visible: input **E-mail** and input **Password** 
+&nbsp;&nbsp; In this login panel is visible: input **E-mail** and input **Password** 
 
 ***
 ### Register page
@@ -24,7 +24,7 @@ Bla bla ćwiczenie
 </p>
 
 #### Description: 
-> In this registration panel is visible a lot of inputs. All inputs from this form are required!
+&nbsp;&nbsp; In this registration panel is visible a lot of inputs. All inputs from this form are required!
 
 ***
 
