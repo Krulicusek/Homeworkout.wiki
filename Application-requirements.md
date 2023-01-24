@@ -9,7 +9,7 @@
 ## Application minimal requirements
 To run this application, you need to meet the cross-platform requirements:
 ### Windows Application
-* **Windows 10** (v.1809)
+* **Windows 10** (Build 1809)
 * Zainstalowany [.NET Framework](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)  w wersji min. 21.37
 * 300GB wolnej pamięci na SSD dysk tysionc
 * 69GB pamięci RAM
