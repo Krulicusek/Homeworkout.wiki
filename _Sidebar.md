@@ -11,7 +11,7 @@
 3. [Account](https://pages.github.com/)
 ***
 ## Developers manual 
-1. [Configuration IDE](https://pages.github.com/)
+1. [Configuration IDE](../wiki/Configuration-IDE/)
 2. [Class structures](https://pages.github.com/)
 - Main class (main app page) 
 - Sub-main class (page 2)
