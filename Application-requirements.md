@@ -1,8 +1,10 @@
 ## Technologies used:
-|     Name    | Version |
-| ------------- | ------------- |
-| **.NET Framework** |  **6.0** (LTS) |
-| **AntDesign Theme**  | 0.12.7  |
+|         Name         |     Version    |
+| -------------        | -------------  |
+| **.NET Framework**   |  **6.0** (LTS) |
+| **ASP.NET Core**     |  **6.0.10**    |
+| **AntDesign Theme**  | **0.12.7**     |
+| **Json.NET**         |  **13.0.2**    |
 
 ## Application minimal requirements
 To run this application, you need to meet the cross-platform requirements:
