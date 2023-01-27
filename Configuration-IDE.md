@@ -40,5 +40,8 @@ In this case, you have to select main folder of Homeworkout repository. Then you
 ## Compile and run
 If you want to compile, debug or run this application, you need build solution first. You have to remember, that before that you should choose specific ***.sln** project file from folder **_HomeWorkoutBackend_** or **_HomeWorkoutFrontend_**.
 
-To compile and run selected Solution just click on **_Compile and run_** Button - _Windows Machine_
+To compile and run selected Solution just click on **_Compile and run_** Button - _Windows Machine_*
 ![obraz](https://user-images.githubusercontent.com/73018121/215127079-85d904a7-8129-48ea-8485-f3454a8a8f2b.png)
+
+*application could start on any other platform (eg. Android, iOS). This procedure is not explained in this tutorial. Please see [MAUI Tutorial](https://learn.microsoft.com/en-us/dotnet/maui/get-started/first-app?view=net-maui-7.0&tabs=vswin&pivots=devices-android)
+If you want run app on other platform, please remember about [Application requirements](../wiki/Application-requirements)
