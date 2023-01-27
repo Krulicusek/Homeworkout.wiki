@@ -20,3 +20,8 @@ Wiki is divided on three chapters. On sidebar is visible short table of contents
 2. [Class structures](../wiki/Class-structures)
 3. [Features](https://pages.github.com/)
 ***
+
+<p align="center">
+<small><i>Created by Jakub Węgrzynowski, Mariusz Miłoń, Jakub Kaniowski, Kuba Solarz</i></small><br/><br/>
+<small>(HomeWorkout © 2023)</small>
+</p>
