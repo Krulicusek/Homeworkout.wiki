@@ -1,7 +1,8 @@
 # Compile and run project in Visual Studio 2022
 **This project could start only at Visual Studio 2022** (older versions of VS are not supported!)
 ## Packages and dependencies
-_**Before run and compile this project, please make sure if you have installed all required packages for your Visual Studio 2022.**_
+_**Before run and compile this project, please make sure if you have installed all required packages** (see [Application requirements](../wiki/Application-requirements) page) **for your Visual Studio 2022.**_
+
 
 To modify your packages at Visual Studio 2022, please run _**Visual Studio Installer**_.
 
@@ -39,3 +40,5 @@ In this case, you have to select main folder of Homeworkout repository. Then you
 ## Compile and run
 If you want to compile, debug or run this application, you need build solution first. You have to remember, that before that you should choose specific ***.sln** project file from folder **_HomeWorkoutBackend_** or **_HomeWorkoutFrontend_**.
 
+To compile and run selected Solution just click on **_Compile and run_** Button - _Windows Machine_
+![obraz](https://user-images.githubusercontent.com/73018121/215127079-85d904a7-8129-48ea-8485-f3454a8a8f2b.png)
