@@ -10,12 +10,11 @@
 To run this application, you need to meet the cross-platform requirements:
 ### Windows Application
 * **Windows 10** (Build 1809)
-* Zainstalowany [.NET Framework](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)  w wersji min. 21.37
-* 300GB wolnej pamięci na SSD dysk tysionc
-* 69GB pamięci RAM
+* Installed [.NET Framework 6.0](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) 
+* 500MB free disk space (~2GB for developers)
 
 ### Android Application
 * **Access to the internet** (Consent to access the Internet and Network State Information on Android)
 * Minimal Android version: **Android 7.0 Nougat** (API Level 24)
-* 1000GB pamięci RAM
-* Stabilność emocjonalną
+* 2GB RAM memory
+* 500MB free disk space
