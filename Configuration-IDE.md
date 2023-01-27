@@ -5,12 +5,12 @@ _**Before run and compile this project, please make sure if you have installed a
 
 To modify your packages at Visual Studio 2022, please run _**Visual Studio Installer**_.
 
+<img width="650" height="250" src="https://user-images.githubusercontent.com/73018121/215120390-93b1b40e-62b0-42d1-8237-1104db8732ca.png"/>
 
-![obraz](https://user-images.githubusercontent.com/73018121/215120390-93b1b40e-62b0-42d1-8237-1104db8732ca.png)
 
 After that, you can choose additional packages to install and click _Modify_ Button.
 
-![obraz](https://user-images.githubusercontent.com/73018121/215121351-2a66a0a7-484d-441a-9093-52be58f0fff0.png)
+<img width="900" height="800" src="https://user-images.githubusercontent.com/73018121/215121351-2a66a0a7-484d-441a-9093-52be58f0fff0.png"/>
 
 **Required packages are selected in the picture above.**
 You may need to restart your computer after installation.
@@ -20,7 +20,7 @@ You may need to restart your computer after installation.
 ## After preparing IDE Environment
 Now, if you have installed all required packages you can [Clone](https://github.com/Krulicusek/Homeworkout.git) this repository to your local file system. Then you can open this directory in Visual Studio 2022.
 
-![obraz](https://user-images.githubusercontent.com/73018121/215122869-aabc6521-b837-451b-940e-933f60c4c31e.png)
+<img width="650" height="400" src="https://user-images.githubusercontent.com/73018121/215122869-aabc6521-b837-451b-940e-933f60c4c31e.png"/>
 
 You can select _Open a project or solution_ or _Open a local folder_
 ### Opening a project or solution
