@@ -1,5 +1,5 @@
 # Compile and run project in Visual Studio 2022
-**This project could start only at Visual Studio 2022** (older versions of VS are not supported!)
+**This project can start only at Visual Studio 2022** (older versions of VS are not supported!)
 ## Packages and dependencies
 _**Before run and compile this project, please make sure if you have installed all required packages** (see [Application requirements](../wiki/Application-requirements) page) **for your Visual Studio 2022.**_
 
