@@ -27,8 +27,15 @@ You can select _Open a project or solution_ or _Open a local folder_
 In this case, you have to select specific ***.sln** file, which are available on one of these folders:
 
 ![obraz](https://user-images.githubusercontent.com/73018121/215123316-5f81af76-6078-4b04-a9c4-d02604d12fdd.png)
+### Opening a local folder
+In this case, you have to select main folder of Homeworkout repository. Then you can see in Visual Studio _Solution Explorer_ something as below:
 
-
-### Structure of project repository
+#### Structure of project repository
 ![obraz](https://user-images.githubusercontent.com/73018121/215118664-59e6cbb3-9c3d-4b75-b266-85d967b5a57a.png)
+> (Expanded project tree)
+
+***
+
+## Compile and run
+If you want to compile, debug or run this application, you need build solution first. You have to remember, that before that you should choose specific ***.sln** project file (**_HomeWorkoutBackend_** or **_HomeWorkoutFrontend_**)
 
