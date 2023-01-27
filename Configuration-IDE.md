@@ -13,11 +13,22 @@ After that, you can choose additional packages to install and click _Modify_ But
 ![obraz](https://user-images.githubusercontent.com/73018121/215121351-2a66a0a7-484d-441a-9093-52be58f0fff0.png)
 
 **Required packages are selected in the picture above.**
-
-
+You may need to restart your computer after installation.
 
 
 ***
+## After preparing IDE Environment
+Now, if you have installed all required packages you can [Clone](https://github.com/Krulicusek/Homeworkout.git) this repository to your local file system. Then you can open this directory in Visual Studio 2022.
+
+![obraz](https://user-images.githubusercontent.com/73018121/215122869-aabc6521-b837-451b-940e-933f60c4c31e.png)
+
+You can select _Open a project or solution_ or _Open a local folder_
+### Opening a project or solution
+In this case, you have to select specific ***.sln** file, which are available on one of these folders:
+
+![obraz](https://user-images.githubusercontent.com/73018121/215123316-5f81af76-6078-4b04-a9c4-d02604d12fdd.png)
+
+
 ### Structure of project repository
 ![obraz](https://user-images.githubusercontent.com/73018121/215118664-59e6cbb3-9c3d-4b75-b266-85d967b5a57a.png)
 
