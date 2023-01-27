@@ -1,2 +1,4 @@
 # Welcome to the Homeworkout wiki!
-Tutaj będą jakieś wstępne informacje o projekcie i o aplikacji
+This Github Wiki includes short describtion, user manual and developer manual of HomeWorkout application.
+
+Wiki is divided on three chapters. On sidebar is visible short table of contents.
