@@ -37,5 +37,5 @@ In this case, you have to select main folder of Homeworkout repository. Then you
 ***
 
 ## Compile and run
-If you want to compile, debug or run this application, you need build solution first. You have to remember, that before that you should choose specific ***.sln** project file (**_HomeWorkoutBackend_** or **_HomeWorkoutFrontend_**)
+If you want to compile, debug or run this application, you need build solution first. You have to remember, that before that you should choose specific ***.sln** project file **_HomeWorkoutBackend_** or **_HomeWorkoutFrontend_**.
 
