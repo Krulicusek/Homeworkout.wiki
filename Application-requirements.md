@@ -1,11 +1,3 @@
-## Technologies used:
-|         Name         |     Version    |
-| -------------        | -------------  |
-| **.NET Framework**   |  **6.0** (LTS) |
-| **ASP .NET Core**     |  **6.0.10**    |
-| **AntDesign Theme**  | **0.12.7**     |
-| **Json.NET**         |  **13.0.2**    |
-
 ## Application minimal requirements
 To run this application, you need to meet the cross-platform requirements:
 ### Windows Application
@@ -18,3 +10,12 @@ To run this application, you need to meet the cross-platform requirements:
 * Minimal Android version: **Android 7.0 Nougat** (API Level 24)
 * 2GB RAM memory
 * 500MB free disk space
+
+## Technologies used
+|         Name         |     Version    |
+| -------------        | -------------  |
+| **.NET Framework**   |  **6.0** (LTS) |
+| **ASP .NET Core**     |  **6.0.10**    |
+| **AntDesign Theme**  | **0.12.7**     |
+| **Json.NET**         |  **13.0.2**    |
+
