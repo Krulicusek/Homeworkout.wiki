@@ -21,7 +21,13 @@ Wiki is divided on three chapters. On sidebar is visible short table of contents
 3. [Features](https://pages.github.com/)
 ***
 
+
+
+
+
+<br/>
+
 <p align="center">
 <small><i>Created by Jakub Węgrzynowski, Mariusz Miłoń, Jakub Kaniowski, Kuba Solarz</i></small><br/><br/>
-<small>(HomeWorkout © 2023)</small>
+
 </p>
