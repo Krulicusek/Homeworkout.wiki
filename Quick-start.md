@@ -1,7 +1,11 @@
 # Homeworkout
 ### Quickstart manual
-After installing client app, you can start application from Windows _**Start Menu**_ -> **_Applications_**
+After installing client app, you can start application from "Classic" Windows _**Start Menu**_ -> **_Applications_**
 ![obraz](https://user-images.githubusercontent.com/73018121/216593157-3da7d5e5-cff9-4d04-b5b1-f4733cd6fa8b.png)
+
+Or standard **Windows 10 Start Menu**
+![obraz](https://user-images.githubusercontent.com/73018121/216595125-7e2ca523-9cad-4c7f-bf77-a56a7c358ffe.png)
+
 
 Then you will see _**Login Screen**_. 
 
