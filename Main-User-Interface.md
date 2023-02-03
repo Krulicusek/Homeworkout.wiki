@@ -5,18 +5,6 @@ If you are logged in Patient mode, you can see all the exercises available in th
 <img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216572885-3a85781f-1254-44a8-b708-7f1836c984c0.png"/>
 </p>
 
-If you are logged as Physioterapist, you have few additional functionalities:
-<p align="left">
-<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216577244-5179ad1d-487a-45bf-98c8-2020be493925.png"/>
-</p>
-
-_Notice that as a physiotherapist, in the menu on the left, instead of the Sequence tab, you have a Patients tab._
-
-From Pyshiotherapist mode you can:
-
-* Add new exercise to application database (Click **_Add exercise_** button)
-* Edit selected exercise (Click **_Edit_** button - near title of exercise)
-* Remove selected exercise from application database (Click **_Delete_** button)
 
 ***
 
@@ -70,6 +58,22 @@ When you choose any exercise, you will see amount of series to do and stopwatch,
 
 #### Description: 
 &nbsp;&nbsp; In this registration panel is visible a lot of inputs. All inputs from this form are required!
+
+***
+
+### Main page - _Exercise_
+If you are logged as Physioterapist, you have few additional functionalities in **_Main screen_**:
+<p align="left">
+<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216577244-5179ad1d-487a-45bf-98c8-2020be493925.png"/>
+</p>
+
+_Notice that as a physiotherapist, in the menu on the left, instead of the Sequence tab, you have a Patients tab._
+
+From Pyshiotherapist mode you can:
+
+* Add new exercise to application database (Click **_Add exercise_** button)
+* Edit selected exercise (Click **_Edit_** button - near title of exercise)
+* Remove selected exercise from application database (Click **_Delete_** button)
 
 ***
 
