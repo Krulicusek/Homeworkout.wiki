@@ -6,6 +6,7 @@ This is normal user mode. Functionalities:
 * Choosing a physiotherapist
 * Access to exercise list
 * Ability to perform a given exercise with a timer.
+
 Manual for this type of user: [User Interface Manual for Patients](https://github.com/Krulicusek/Homeworkout/wiki/Manual-of-UI-Homeworkout#patient-mode)
 
 ## Physiotherapist mode
@@ -13,4 +14,5 @@ This is physiotherapist mode. Functionalities:
 * Access to the database of all assigned patients.
 * Ability to define new types of exercises
 * Ability to create training plans for the selected patient
+
 Manual for this type of user: [User Interface Manual for Physiotherapists](https://github.com/Krulicusek/Homeworkout/wiki/Manual-of-UI-Homeworkout#physiotherapist-mode)
