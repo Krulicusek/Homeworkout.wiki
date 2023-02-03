@@ -20,16 +20,25 @@ From Pyshiotherapist mode you can:
 
 ***
 
-### Homework Sequence
-Normal view on Homework Sequence Panel:
+### Physiotherapist
+After successful registration and logging in, as a new user (**Patient**), you can choose your physiotherapist in the **_Physiotherapist_** tab.
+After making your selection, you will be assigned to a physiotherapist, and you will be able to view your exercise plan in the _**Homework Sequence**_ tab
 <p align="left">
-<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216573211-ea0afb06-9639-4424-ae2a-7c97ec71a98e.png"/>
+<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216586779-20614dc4-81ee-4291-b3fc-40d4f3c860be.png"/>
 </p>
-Here you can choose exercises from those assigned to your account by physiotherapists. To do this, just press the **_Start Excercise _** button:
 
-![obraz](https://user-images.githubusercontent.com/73018121/216574247-44cdcaec-b56b-467a-89fc-4418f9a00a9f.png)
+If you do not have any excercises to do, you can see a short information **_You do not homework :)_**
+<p align="left">
+<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216573357-bc81c048-beef-40fe-9806-9af875f57671.png"/>
+</p>
 
+***
 
+### Homework Sequence
+In the Homework Sequence tab, there is a list of exercises assigned to the patient. For each exercise, the number of repetitions and the time allotted for each repetition are added. From this screen, you can select an exercise - with the **_Start Exercise_** button
+<p align="left">
+<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216587642-d1ed975d-5db3-4539-80f4-e2f810081158.png"/>
+</p>
 
 
 If you do not have any excercises to do, you can see a short information **_You do not homework :)_**
@@ -38,6 +47,8 @@ If you do not have any excercises to do, you can see a short information **_You 
 </p>
 
 ***
+
+
 
 ### Excercise timer page
 When you choose any excercise, you will see amount of series to do and stopwatch, which can be stopped, resumed or restarted.   
