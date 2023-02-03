@@ -94,7 +94,7 @@ Token| string
 PhysioId| string
 
 **Additional methods:**
-```
+```csharp
         public UserBasicDetail(User user)
         {
             this.Id = user.Id.ToString();
