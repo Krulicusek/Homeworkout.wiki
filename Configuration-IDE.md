@@ -47,7 +47,8 @@ If you want to compile, debug or run this application, you need build solution f
 ### 2. Configure HomeWorkout Frontend
 When you have opened two *.sln files, you have to configure Frontend before run - please **right click** on **HomeWorkoutMAUI** and then **select _Set as Startup Project_**.
 
-![obraz](https://user-images.githubusercontent.com/73018121/216556576-8471f548-18e1-429a-b886-993157ce9c50.png)
+<img width="350" height="786" src="https://user-images.githubusercontent.com/73018121/216560855-da878f48-7e70-4d9f-8158-0b89511fb0bc.png"/>
+
 
 ### 3. Compile and run HomeWorkout Backend
 
@@ -77,7 +78,8 @@ If the build was successful, you should see the server console and client app ru
 
 ### Default user/pass for testing: 
 **Physioterapist account (user/pass):** r@k/r@k
-**Normal user account (user/pass): ** b@k/b@k
+
+**Normal user account (user/pass):** b@k/b@k
 
 
 ***
