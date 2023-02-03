@@ -11,14 +11,12 @@ Wiki is divided on three chapters. On sidebar is visible short table of contents
 3. [Quick start](../wiki/Quick-start)
 ***
 ## User manual 
-1. [Main user interface](../wiki/Main-User-Interface)
-2. [Application modes](../wiki/Application-modes)
-3. [Account](https://pages.github.com/)
+1. [Application modes](../wiki/Application-modes)
+2. [Main user interface](../wiki/Main-User-Interface)
 ***
 ## Developers manual 
 1. [Configuration IDE](../wiki/Configuration-IDE)
 2. [Class structures](../wiki/Class-structures)
-3. [Features](https://pages.github.com/)
 ***
 
 
