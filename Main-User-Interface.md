@@ -1,5 +1,5 @@
 # Manual of UI Homeworkout
-### Main page - _Excercise_
+### Main page - _Exercise_
 If you are logged in Patient mode, you can see all the exercises available in the app's database. Each block of exercises contains a short description of the exercise and a picture with the correct execution of this exercise.
 <p align="left">
 <img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216572885-3a85781f-1254-44a8-b708-7f1836c984c0.png"/>
@@ -14,9 +14,9 @@ _Notice that as a physiotherapist, in the menu on the left, instead of the Seque
 
 From Pyshiotherapist mode you can:
 
-* Add new excercise to application database (Click **_Add excercise_** button)
-* Edit selected excercise (Click **_Edit_** button - near title of excercise)
-* Remove selected excercise from application database (Click **_Delete_** button)
+* Add new exercise to application database (Click **_Add exercise_** button)
+* Edit selected exercise (Click **_Edit_** button - near title of exercise)
+* Remove selected exercise from application database (Click **_Delete_** button)
 
 ***
 
@@ -25,11 +25,6 @@ After successful registration and logging in, as a new user (**Patient**), you c
 After making your selection, you will be assigned to a physiotherapist, and you will be able to view your exercise plan in the _**Homework Sequence**_ tab
 <p align="left">
 <img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216586779-20614dc4-81ee-4291-b3fc-40d4f3c860be.png"/>
-</p>
-
-If you do not have any excercises to do, you can see a short information **_You do not homework :)_**
-<p align="left">
-<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216573357-bc81c048-beef-40fe-9806-9af875f57671.png"/>
 </p>
 
 ***
@@ -50,12 +45,31 @@ If you do not have any excercises to do, you can see a short information **_You 
 
 
 
-### Excercise timer page
-When you choose any excercise, you will see amount of series to do and stopwatch, which can be stopped, resumed or restarted.   
+### Exercise timer page
+When you choose any exercise, you will see amount of series to do and stopwatch, which can be stopped, resumed or restarted.   
 <p align="left">
 <img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216576127-1538de9f-94ec-4750-aef1-0bcf35c69e62.png"/>
 </p>
 
+
+***
+
+### Login page
+<p align="left">
+<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/214324750-cb4759bd-a589-4d0b-b973-790b49dc8d3b.png"/>
+</p>
+
+#### Description:
+&nbsp;&nbsp; In this login panel is visible: input **E-mail** and input **Password** 
+
+***
+### Register page
+<p align="left">
+<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/214325302-57204131-bf59-42de-a5c2-9bf200f9b3da.png"/>
+</p>
+
+#### Description: 
+&nbsp;&nbsp; In this registration panel is visible a lot of inputs. All inputs from this form are required!
 
 ***
 
@@ -90,7 +104,7 @@ Click the _**Post Sequence**_ button to commit the changes.
 
 ***
 
-### Add excercise
+### Add exercise
 <p align="left"><b><i>This view is visible only if you are logged in as Physioterapist!</i></b></p>
 
 <p align="left">
@@ -103,24 +117,7 @@ This screen allows you to fill out a form to define a new type of exercise. All 
 
 
 
-### Login page
-<p align="left">
-<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/214324750-cb4759bd-a589-4d0b-b973-790b49dc8d3b.png"/>
-</p>
 
-#### Description:
-&nbsp;&nbsp; In this login panel is visible: input **E-mail** and input **Password** 
-
-***
-### Register page
-<p align="left">
-<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/214325302-57204131-bf59-42de-a5c2-9bf200f9b3da.png"/>
-</p>
-
-#### Description: 
-&nbsp;&nbsp; In this registration panel is visible a lot of inputs. All inputs from this form are required!
-
-***
 
 
 
