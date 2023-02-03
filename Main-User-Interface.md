@@ -4,6 +4,16 @@
 <img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216572885-3a85781f-1254-44a8-b708-7f1836c984c0.png"/>
 </p>
 
+If you are logged as Physioterapist, you have few additional functionalities:
+<p align="left">
+<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216577244-5179ad1d-487a-45bf-98c8-2020be493925.png"/>
+</p>
+
+From Pyshiotherapist mode you can:
+
+* Add new excercise to application database (Click **_Add excercise_** button)
+* Edit selected excercise (Click **_Edit_** button - near title of excercise)
+* Remove selected excercise from application database (Click **_Delete_** button)
 
 ***
 
