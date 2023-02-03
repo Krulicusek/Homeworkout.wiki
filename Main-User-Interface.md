@@ -79,6 +79,19 @@ Click the _**Post Sequence**_ button to commit the changes.
 
 ***
 
+### Add excercise
+<p align="left"><b><i>This view is visible only if you are logged in as Physioterapist!</i></b></p>
+
+<p align="left">
+<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216583143-df95cc2e-b6c1-4d1e-b8ec-02b10493af84.png"/>
+</p>
+
+This screen allows you to fill out a form to define a new type of exercise. All form fields are required.
+
+***
+
+
+
 ### Login page
 <p align="left">
 <img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/214324750-cb4759bd-a589-4d0b-b973-790b49dc8d3b.png"/>
