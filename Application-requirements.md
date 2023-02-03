@@ -11,7 +11,7 @@ To run this application, you need to meet the cross-platform requirements:
 * 2GB RAM memory
 * 500MB free disk space
 
-## Technologies used
+## Technologies used (_for developers only_)
 |         Name         |     Version    |
 | -------------        | -------------  |
 | **.NET Framework**   |  **6.0** (LTS) |
