@@ -25,14 +25,14 @@ Normal view on Homework Sequence Panel:
 <p align="left">
 <img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216573211-ea0afb06-9639-4424-ae2a-7c97ec71a98e.png"/>
 </p>
-Here you can choose exercises from those assigned to your account by physiotherapists. To do this, just press the _**Start Excercise**_ button:
+Here you can choose exercises from those assigned to your account by physiotherapists. To do this, just press the **_Start Excercise _** button:
 
 ![obraz](https://user-images.githubusercontent.com/73018121/216574247-44cdcaec-b56b-467a-89fc-4418f9a00a9f.png)
 
 
 
 
-If you have not any excercises to do, you can see a short information **_You do not homework :)_**
+If you do not have any excercises to do, you can see a short information **_You do not homework :)_**
 <p align="left">
 <img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216573357-bc81c048-beef-40fe-9806-9af875f57671.png"/>
 </p>
@@ -45,6 +45,37 @@ When you choose any excercise, you will see amount of series to do and stopwatch
 <img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216576127-1538de9f-94ec-4750-aef1-0bcf35c69e62.png"/>
 </p>
 
+
+***
+
+### Patients
+<p align="left"><b><i>This view is visible only if you are logged in as Physioterapist!</i></b></p>
+
+
+If you don't have any patients assigned to you, you'll see a message on the screen: **_No patients associated with this user_**
+<p align="left">
+<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216580719-0c56b414-18f6-4057-8a23-90e4d4f99fa8.png"/>
+</p>
+
+Normally, you can see the list of people assigned to you. By clicking on a given user, you will go to the training plan modification screen.
+
+<p align="left">
+<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216580804-82afb735-be6b-49b1-abfe-0744fd2e3f12.png"/>
+</p>
+
+
+***
+
+### Modification of the training plan
+<p align="left"><b><i>This view is visible only if you are logged in as Physioterapist!</i></b></p>
+
+<p align="left">
+<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216582326-7704b44f-ad65-4a73-a51f-7a1119156e1c.png"/>
+</p>
+
+This screen shows a list of all exercise types previously added to the database, which you can assign to a selected patient.
+All you have to do is select **_Number of times_** and **_Number of Seconds_** for each repetition.
+Click the _**Post Sequence**_ button to commit the changes.
 
 ***
 
