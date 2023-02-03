@@ -60,7 +60,7 @@ After that, you should see Console Window, and Swagger documentation:
 ![obraz](https://user-images.githubusercontent.com/73018121/216557404-b31ba127-e2e4-4366-beaf-0efc6f1e0ed6.png)
 
 ### 4. Compile and run HomeWorkout Frontend (client application)
-**The procedure for compile and run Frontend is this same as in part 3. Just click _Run and Compile*_**
+**The procedure for compile and run Frontend is this same as in part 3. Just click _Run and Compile_**
 
 If you want open app in other platform (for eg. as Android), you have to **modify your _MauiProgram.cs_ file**
 
