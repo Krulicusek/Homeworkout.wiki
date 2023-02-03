@@ -38,10 +38,47 @@ In this case, you have to select main folder of Homeworkout repository. Then you
 ***
 
 ## Compile and run
-If you want to compile, debug or run this application, you need build solution first. You have to remember, that before that you should choose specific ***.sln** project file from folder **_HomeWorkoutBackend_** or **_HomeWorkoutFrontend_**.
+If you want to compile, debug or run this application, you need build solution first. You have to remember, that before that you should choose specific ***.sln** project file from folder **_HomeWorkoutBackend_** or **_HomeWorkoutFrontend_**. For testing client application (HomeWorkout Frontend) you have to compile and run HomeWorkout Backend previously.
 
-To compile and run selected Solution just click on **_Compile and run_** Button - _Windows Machine_*
+## Run project - in few steps
+### 1. Open **Visual Studio 2022** and **select folder to open** as below:
+<img width="1024" height="450" src="https://user-images.githubusercontent.com/73018121/216555816-0342a049-7fd3-42ea-8fff-7701a3339201.png"/>
+
+### 2. Configure HomeWorkout Frontend
+When you have opened two *.sln files, you have to configure Frontend before run - please **right click** on **HomeWorkoutMAUI** and then **select _Set as Startup Project_**.
+
+![obraz](https://user-images.githubusercontent.com/73018121/216556576-8471f548-18e1-429a-b886-993157ce9c50.png)
+
+### 3. Compile and run HomeWorkout Backend
+
+To compile and run **HomeWorkout Backend** just click on **_Compile and run_** Button - _Windows Machine_
 ![obraz](https://user-images.githubusercontent.com/73018121/215127079-85d904a7-8129-48ea-8485-f3454a8a8f2b.png)
+
+After that, you should see Console Window, and Swagger documentation:
+
+![obraz](https://user-images.githubusercontent.com/73018121/216557404-b31ba127-e2e4-4366-beaf-0efc6f1e0ed6.png)
+
+### 4. Compile and run HomeWorkout Frontend (client application)
+**The procedure for compile and run Frontend is this same as in part 3. Just click _Run and Compile*_**
+
+If you want open app in other platform (for eg. as Android), you have to **modify your _MauiProgram.cs_ file**
+
+![obraz](https://user-images.githubusercontent.com/73018121/216558550-1389dc7a-3bec-4f81-a0ef-043db15545c0.png)
+
+In this case if you want use android platform you have to uncomment/comment specific line (marked in yellow rectangle). 
 
 *application could start on any other platform (eg. Android, iOS). This procedure is not explained in this tutorial. Please see [MAUI Tutorial](https://learn.microsoft.com/en-us/dotnet/maui/get-started/first-app?view=net-maui-7.0&tabs=vswin&pivots=devices-android).
 If you want run app on other platform, please remember about [Application requirements](../wiki/Application-requirements)
+
+### 5. Running application
+If the build was successful, you should see the server console and client app running as below:
+
+![obraz](https://user-images.githubusercontent.com/73018121/216559388-49e22b3b-9863-4224-acc0-37363d46b8ae.png)
+
+### Default user/pass for testing: 
+**Physioterapist account (user/pass):** r@k/r@k
+**Normal user account (user/pass): ** b@k/b@k
+
+
+***
+ 
