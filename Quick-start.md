@@ -21,6 +21,7 @@ If you do not have account: Please Register - click **_Click here to create new 
 </p>
 
 
-***
+### Done
+**After following the above steps, you can fully use the application**. A detailed manual can be found [here](../wiki/Manual-of-UI-Homeworkout).
 
-After following the above steps, you can fully use the application. A detailed manual can be found [here](../wiki/Manual-of-UI-Homeworkout).
+***
