@@ -43,15 +43,18 @@ When you choose any exercise, you will see amount of series to do and stopwatch,
 ***
 
 ### Login page
+This is the default page displayed right after launching the application. Used to log in users. 
 <p align="left">
 <img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/214324750-cb4759bd-a589-4d0b-b973-790b49dc8d3b.png"/>
 </p>
-
+In the corner of the screen it is possible to go to registration (if the user does not have an account in the system)
 #### Description:
 &nbsp;&nbsp; In this login panel is visible: input **E-mail** and input **Password** 
 
 ***
 ### Register page
+The registration page allows you to create an account in the system.
+The user must fill in all fields of the form with data, and then select his role: Patient or Physiotherapist.
 <p align="left">
 <img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/214325302-57204131-bf59-42de-a5c2-9bf200f9b3da.png"/>
 </p>
