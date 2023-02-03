@@ -1,5 +1,6 @@
 # Manual of UI Homeworkout
 ### Main page - _Excercise_
+If you are logged in Patient mode, you can see all the exercises available in the app's database. Each block of exercises contains a short description of the exercise and a picture with the correct execution of this exercise.
 <p align="left">
 <img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216572885-3a85781f-1254-44a8-b708-7f1836c984c0.png"/>
 </p>
