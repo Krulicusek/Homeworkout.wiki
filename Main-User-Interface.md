@@ -1,11 +1,31 @@
 # Manual of UI Homeworkout
-### Main page
-Bla bla
+### Main page - _Excercise_
+<p align="left">
+<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216572885-3a85781f-1254-44a8-b708-7f1836c984c0.png"/>
+</p>
+
 
 ***
 
-### Excercise page
-Bla bla ćwiczenie
+### Homework Sequence
+Normal view on Homework Sequence Panel:
+<p align="left">
+<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216573211-ea0afb06-9639-4424-ae2a-7c97ec71a98e.png"/>
+</p>
+Here you can choose exercises from those assigned to your account by physiotherapists. To do this, just press the _**Start Excercise**_ button:
+
+![obraz](https://user-images.githubusercontent.com/73018121/216574247-44cdcaec-b56b-467a-89fc-4418f9a00a9f.png)
+
+
+
+
+If you have not any excercises to do, you can see a short information **_You do not homework :)_**
+<p align="left">
+<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216573357-bc81c048-beef-40fe-9806-9af875f57671.png"/>
+</p>
+
+
+
 
 ***
 
