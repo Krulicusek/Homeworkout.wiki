@@ -1,4 +1,3 @@
-# Manual of UI Homeworkout
 # Patient Mode
 ### Main page - _Exercise_
 If you are logged in Patient mode, you can see all the exercises available in the app's database. Each block of exercises contains a short description of the exercise and a picture with the correct execution of this exercise.
