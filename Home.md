@@ -12,7 +12,7 @@ Wiki is divided on three chapters. On sidebar is visible short table of contents
 ***
 ## User manual 
 1. [Application modes](../wiki/Application-modes)
-2. [Main user interface](../wiki/Main-User-Interface)
+2. [Manual of User Interface Homeworkout](../wiki/Main-User-Interface)
 ***
 ## Developers manual 
 1. [Configuration IDE](../wiki/Configuration-IDE)
