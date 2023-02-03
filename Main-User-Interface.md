@@ -24,7 +24,13 @@ If you have not any excercises to do, you can see a short information **_You do 
 <img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216573357-bc81c048-beef-40fe-9806-9af875f57671.png"/>
 </p>
 
+***
 
+### Excercise timer page
+When you choose any excercise, you will see amount of series to do and stopwatch, which can be stopped, resumed or restarted.   
+<p align="left">
+<img width="800" height="500" src="https://user-images.githubusercontent.com/73018121/216576127-1538de9f-94ec-4750-aef1-0bcf35c69e62.png"/>
+</p>
 
 
 ***
