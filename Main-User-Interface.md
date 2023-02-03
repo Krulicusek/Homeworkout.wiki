@@ -1,4 +1,5 @@
 # Manual of UI Homeworkout
+# Patient Mode
 ### Main page - _Exercise_
 If you are logged in Patient mode, you can see all the exercises available in the app's database. Each block of exercises contains a short description of the exercise and a picture with the correct execution of this exercise.
 <p align="left">
@@ -60,7 +61,7 @@ When you choose any exercise, you will see amount of series to do and stopwatch,
 &nbsp;&nbsp; In this registration panel is visible a lot of inputs. All inputs from this form are required!
 
 ***
-
+# Physiotherapist Mode
 ### Main page - _Exercise_
 If you are logged as Physioterapist, you have few additional functionalities in **_Main screen_**:
 <p align="left">
