@@ -1,11 +1,5 @@
 # **_HomeWorkout_**
 _Homeworkout_ is a **multi-platform application** designed to facilitate physical activity and contact with people involved in the patient's physical development.
 
-The application allows you to conduct any movement training as well as an exercise plan personalized by a physiotherapist.
+The Homeworkout application allows you to create personalized training plans for patients. Patients have the opportunity to learn the correct way to perform exercises and, thanks to the built-in functions, they can exercise together with the application. The physiotherapist has access to all his patients and has information about their progress.
 
-
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
